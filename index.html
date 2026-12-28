@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yushi Huang | Mathematics</title>
+  <meta name="description" content="Yushi Huang, mathematics undergraduate at the University of Pennsylvania. Numerical PDEs, geometry processing, and scientific machine learning.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="bar">
+      <a class="brand" href="./index.html" aria-label="Yushi Huang, home"><img src="assets/mark.svg" alt="" width="62" height="49"></a>
+      <nav aria-label="Main">
+        <a href="./index.html" aria-current="page">Home</a>
+        <a href="./writing.html" >Writing</a>
+        <button class="theme" type="button" aria-label="Use dark theme" title="Use dark theme">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path class="moon" d="M20.8 14.1A9 9 0 0 1 9.9 3.2 9 9 0 1 0 20.8 14.1Z"/><g class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></g></svg>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="name">
+        <div class="bio">
+          <h1 id="name">Yushi Huang</h1>
+          <p>I’m an undergraduate studying mathematics at the <a href="https://www.upenn.edu/">University of Pennsylvania</a>. I previously studied at <a href="https://www.rice.edu/">Rice University</a>.</p>
+          <p>My research interests span numerical PDEs, geometry processing, and scientific machine learning. I’m especially interested in how to preserve physical laws when simulating fluids and learning solutions to PDEs.</p>
+        </div>
+        <div class="avatar">
+          <!-- Replace this image with assets/portrait.jpg and set alt to Yushi Huang. -->
+          <img src="assets/landscape.svg" alt="Illustrated mountain landscape" width="224" height="224">
+        </div>
+      </section>
+      <section class="publications" aria-labelledby="pubs">
+        <h2 id="pubs">Publications</h2>
+        <article class="pub-row">
+          <button class="teaser" aria-label="Enlarge mathematical illustration" title="Enlarge illustration" type="button"><img src="assets/elliptic.svg" alt="A gridded solution surface with a warm peak and a blue trough"></button>
+          <div class="paper">
+            <h3>Learning Solutions to Elliptic PDEs via Local Mass Conservation Minimization</h3>
+            <p class="authors">Adrian Celaya, <strong>Yushi Huang</strong>, Yimo Wang, David Fuentes, and Beatrice Riviere</p>
+            <p class="venue">DG-NINN · Manuscript, 2026</p>
+            <div class="actions">
+              <button aria-expanded="false" aria-controls="abstract">Abstract</button>
+              <button aria-expanded="false" aria-controls="bibtex">BibTeX</button>
+            </div>
+          </div>
+          <section class="panel" id="abstract" hidden>
+            <h4>Abstract</h4>
+            <p>We formulate and analyze a novel unsupervised framework for learning solutions to elliptic partial differential equations (PDEs) by minimizing a physical-based local mass conservation loss inspired by the property of discontinuous Galerkin (DG) methods. Our method trains neural networks to predict solutions of PDEs that lie in the DG space. The loss function penalizes violations of local mass balance on each element and penalizes discontinuities of functions and normal fluxes across mesh interfaces. Error bounds are theoretically derived and show convergence of the unsupervised method with respect to the mesh sizes under the assumption of controlled optimization error. Our method achieves accuracy comparable to traditional DG solvers across multiple grid resolutions for various exact solutions. We further demonstrate that our predicted solutions can serve as efficient initial guesses for iterative linear solvers. Our results highlight the effectiveness of embedding physical conservation laws directly into learning objectives for scientific machine learning.</p>
+          </section>
+          <section class="panel" id="bibtex" hidden>
+            <h4>BibTeX</h4>
+            <pre>@unpublished{celaya2026learning,
+  title = {Learning Solutions to Elliptic {PDEs} via Local Mass Conservation Minimization},
+  author = {Celaya, Adrian and Huang, Yushi and Wang, Yimo and Fuentes, David and Riviere, Beatrice},
+  year = {2026},
+  note = {Manuscript}
+}</pre>
+            <button class="secondary" id="copy" aria-live="polite">Copy BibTeX</button>
+          </section>
+        </article>
+      </section>
+      <dialog id="plot" aria-label="DG-NINN illustration">
+        <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+        <img src="assets/elliptic.svg" alt="Perspective view of a sinusoidal surface on a square mesh">
+        <p>Illustrative solution of Poisson’s equation on the unit square</p>
+        <p class="equation">u(x, y) = sin(2πx) sin(πy)</p>
+      </dialog>
+    </main>
+    <footer>© 2026 Yushi Huang</footer>
+  </div>
+</body>
+</html>
