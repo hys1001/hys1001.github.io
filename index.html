@@ -6,8 +6,8 @@
   <title>Yushi Huang | Mathematics</title>
   <meta name="description" content="Yushi Huang, mathematics undergraduate at the University of Pennsylvania. Physics-informed learning, geometric fluid simulation, and reduced-order modeling.">
   <link rel="icon" href="assets/mark.svg">
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="site.js?v=3" defer></script>
 </head>
 <body>
   <div class="wrapper">
@@ -36,7 +36,9 @@
       <section class="publications" aria-labelledby="pubs">
         <h2 id="pubs">Publications</h2>
         <article class="pub-row">
-          <button class="teaser" aria-label="Enlarge mathematical illustration" title="Enlarge illustration" type="button"><img src="assets/elliptic.svg" alt="A gridded solution surface with a warm peak and a blue trough"></button>
+          <button class="teaser" type="button" aria-label="Enlarge DG-NINN flow animation" aria-haspopup="dialog" title="Enlarge flow animation">
+            <img src="assets/DG-NINN.svg" width="1080" height="480" alt="A source and sink feed a DG-NINN that predicts pressure. Dots trace Darcy flow over pressure contours.">
+          </button>
           <div class="paper">
             <h3>Learning Solutions to Elliptic PDEs via Local Mass Conservation Minimization</h3>
             <p class="authors">Adrian Celaya, <strong>Yushi Huang</strong>, Yimo Wang, David Fuentes, and Beatrice Riviere</p>
@@ -64,9 +66,12 @@
       </section>
       <dialog id="plot" aria-label="DG-NINN illustration">
         <form method="dialog"><button class="close" aria-label="Close">×</button></form>
-        <img src="assets/elliptic.svg" alt="Perspective view of a sinusoidal surface on a square mesh">
-        <p>Illustrative solution of Poisson’s equation on the unit square</p>
-        <p class="equation">u(x, y) = sin(2πx) sin(πy)</p>
+        <object data="assets/DG-NINN.svg" type="image/svg+xml" tabindex="-1" aria-label="DG-NINN diagram with moving dots tracing Darcy flow">
+          <img src="assets/DG-NINN.svg" alt="DG-NINN, Darcy pressure contours and flow paths">
+        </object>
+        <p>Fluid enters at the orange source and leaves at the purple sink. The dots show flow direction, with speed scaled for visibility.</p>
+        <p class="plot-note">This illustrative pressure field comes from minimizing the loss directly over the DG coefficients on a 64 × 64 grid. It is not a trained network prediction.</p>
+        <button class="secondary" id="motion" type="button" hidden>Pause animation</button>
       </dialog>
     </main>
   </div>

@@ -42,7 +42,36 @@ if (get('.paper')) {
     }
     setTimeout(()=>copy.textContent='Copy BibTeX',2300);
   };
-  get('.teaser').onclick=()=>get('#plot').showModal();
+  const plot=get('#plot');
+  const graphic=get('#plot object');
+  const motion=get('#motion');
+  function prepareMotion(){
+    if(!graphic || !motion) return;
+    const svg=graphic.contentDocument?.documentElement;
+    if(!svg?.pauseAnimations) return;
+    svg.setAttribute('width','100%');
+    svg.setAttribute('height','100%');
+    const layer=svg.querySelector('#motion');
+    if(!layer) return;
+    function play(on){
+      if(on){
+        layer.style.display='inline';
+        svg.unpauseAnimations();
+      } else {
+        svg.pauseAnimations();
+      }
+      motion.textContent=on?'Pause animation':'Play animation';
+    }
+    motion.hidden=false;
+    motion.onclick=()=>play(svg.animationsPaused());
+    play(plot.open && !matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+  graphic?.addEventListener('load',prepareMotion);
+  plot.addEventListener('close',prepareMotion);
+  get('.teaser').onclick=()=>{
+    plot.showModal();
+    prepareMotion();
+  };
   for(const modal of document.querySelectorAll('dialog')) modal.onclick=e=>{
     if(e.target===modal && !modal.matches(':hover')) modal.close();
   };

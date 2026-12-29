@@ -38,8 +38,8 @@ nav a[aria-current],.theme:hover{color:var(--active)}
 .bio p+p{margin-top:14px}
 .avatar img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;display:block}
 .pub-row,.post{display:grid;grid-template-columns:28% minmax(0,1fr);gap:18px 5%;align-items:center;padding:20px 0}
-.teaser{width:100%;border:1px solid var(--line);border-radius:5px;background:var(--paper);padding:5px;cursor:zoom-in}
-.teaser:hover{border-color:var(--accent)}
+.teaser{width:100%;border-radius:5px;cursor:zoom-in}
+.teaser:hover{outline:1px solid var(--accent);outline-offset:3px}
 .teaser img,.post img{display:block;width:100%;height:auto}
 .authors{margin-top:5px}
 .venue,.post p{margin-top:4px}
@@ -57,8 +57,10 @@ dialog{color:var(--text);background:var(--paper);border:1px solid var(--line);pa
 dialog::backdrop{background:#0d1e3b66}
 dialog p{margin:12px 0}
 .close{position:absolute;top:6px;right:10px;font-size:22px;width:32px}
-#plot img{width:95%}
-.equation{font-style:italic;margin-bottom:0}
+#plot{width:min(96vw,1122px);padding:38px 20px 14px}
+#plot object,#plot img{display:block;width:100%;height:auto;aspect-ratio:9/4;pointer-events:none}
+#plot p{max-width:74ch;line-height:1.45;margin:12px auto 6px}
+#plot .plot-note{font-size:13px;color:var(--quiet);margin-top:6px}
 .writing{padding-top:34px}
 .sub{margin:14px 0 26px}
 .post{border-top:1px solid var(--line);grid-template-columns:22% minmax(0,1fr);padding:24px 0}
@@ -71,9 +73,9 @@ dialog p{margin:12px 0}
   .bio h1{min-height:clamp(70px,22vw,104px);display:flex;align-items:center;max-width:75%;text-align:left}
   .avatar{position:absolute;width:clamp(70px,22vw,104px);top:24px;right:0}
   .pub-row,.post{grid-template-columns:minmax(0,1fr);gap:14px}
-  .teaser{width:min(210px,80%)}
+  .teaser{width:min(100%,380px)}
   .post img{width:135px}
   .panel{padding:14px}
   footer{margin-top:24px}
-  dialog{padding:28px 16px}
+  #plot{padding:36px 10px 12px}
 }
