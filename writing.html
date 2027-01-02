@@ -6,8 +6,8 @@
   <title>Writing · Yushi Huang</title>
   <meta name="description" content="Research blog posts, coursework, and directed reading by Yushi Huang.">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
-  <link rel="stylesheet" href="style.css?v=6">
-  <script src="site.js?v=4" defer></script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script src="site.js?v=5" defer></script>
 </head>
 <body>
   <div class="wrapper">
@@ -26,7 +26,12 @@
         <h1>Writing</h1>
         <p class="sub">Project blog posts from the <a href="https://sgi.mit.edu/">MIT Summer Geometry Initiative</a>, 2026.</p>
         <article class="post" id="flow">
-          <img src="assets/flow.svg" alt="" width="160" height="95">
+          <a class="post-visual" href="assets/clebsch-fluids-compact.mp4" target="_blank" rel="noopener" aria-label="Open the full-size Clebsch fluid simulation animation" title="Enlarge animation">
+            <video class="clebsch-video" width="1008" height="592" autoplay muted loop playsinline preload="metadata" poster="assets/clebsch-fluids-poster.webp" aria-label="A smooth surface and its simplicial mesh, animated planar vortices, and flowing fields on the Stanford bunny.">
+              <source src="assets/clebsch-fluids-compact.mp4" type="video/mp4">
+              <img src="assets/clebsch-fluids-poster.webp" alt="Geometric fluid simulation on a plane and curved surface" width="1008" height="592">
+            </video>
+          </a>
           <div>
             <h2>Geometric Fluid Simulation with Clebsch Representation</h2>
             <p>We combine the Clebsch representation with discrete exterior calculus to simulate incompressible fluids while preserving their geometric structure.</p>

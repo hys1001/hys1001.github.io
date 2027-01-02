@@ -61,3 +61,16 @@ if (get('.paper')) {
     if(e.target===modal && !modal.matches(':hover')) modal.close();
   };
 }
+
+// Honor reduced-motion preferences while retaining the static video poster.
+const clebschVideo=get('.clebsch-video');
+if(clebschVideo){
+  const preference=matchMedia('(prefers-reduced-motion: reduce)');
+  function updateClebschMotion(){
+    clebschVideo.autoplay=!preference.matches;
+    if(preference.matches) clebschVideo.pause();
+    else clebschVideo.play().catch(()=>{});
+  }
+  updateClebschMotion();
+  preference.addEventListener?.('change',updateClebschMotion);
+}
