@@ -69,6 +69,8 @@ dialog p{margin:12px 0}
 .link-separator{color:var(--quiet)}
 .post img.reconstruction{border-radius:3px;border:1px solid var(--line);background:#fff}
 .dark .post img.reconstruction{filter:none}
+.post img.protein-teaser{background:#fff;object-fit:contain}
+.dark .post img.protein-teaser{filter:none}
 .post-visual{display:block;pointer-events:none}
 .post-visual img{display:block;width:100%;height:auto;aspect-ratio:720/423;border-radius:4px;object-fit:contain;background:#fff}
 .dark .post-visual img{filter:none}
@@ -87,7 +89,7 @@ dialog p{margin:12px 0}
   .post img{width:135px}
   .post-visual{width:min(100%,235px)}
   .post-visual img{width:100%}
-  .post img.reconstruction{width:min(100%,235px)}
+  .post img.reconstruction,.post img.protein-teaser{width:min(100%,235px)}
   .panel{padding:14px}
   footer{margin-top:24px}
   #plot{padding:36px 10px 12px}
