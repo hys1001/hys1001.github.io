@@ -65,7 +65,14 @@ dialog p{margin:12px 0}
 .sub{margin:14px 0 26px}
 .post{border-top:1px solid var(--line);grid-template-columns:22% minmax(0,1fr);padding:24px 0}
 .post p{margin:8px 0}
-.status{color:var(--quiet)}
+.entry-links{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.link-separator{color:var(--quiet)}
+.post img.reconstruction{border-radius:3px;border:1px solid var(--line);background:#fff}
+.dark .post img.reconstruction{filter:none}
+.other-writing{padding:16px 0 30px}
+.other-writing>h2{margin:4px 0 20px}
+.writing-entry{border-top:1px solid var(--line);padding:19px 0}
+.writing-entry p{margin:5px 0;color:var(--quiet)}
 .wrapper:has(.writing) footer{margin-top:6px}
 
 @media(max-width:660px){
@@ -75,6 +82,7 @@ dialog p{margin:12px 0}
   .pub-row,.post{grid-template-columns:minmax(0,1fr);gap:14px}
   .teaser{width:min(100%,380px)}
   .post img{width:135px}
+  .post img.reconstruction{width:min(100%,235px)}
   .panel{padding:14px}
   footer{margin-top:24px}
   #plot{padding:36px 10px 12px}

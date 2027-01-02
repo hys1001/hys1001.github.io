@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Yushi Huang | Mathematics</title>
   <meta name="description" content="Yushi Huang, mathematics undergraduate at the University of Pennsylvania. Physics-informed learning, geometric fluid simulation, and reduced-order modeling.">
-  <link rel="icon" href="assets/mark.svg">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="site.js?v=3" defer></script>
+  <link rel="icon" href="assets/calabi-yau.svg">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="site.js?v=4" defer></script>
 </head>
 <body>
   <div class="wrapper">
     <header class="bar">
-      <a class="brand" href="./" aria-label="Yushi Huang, home"><img src="assets/mark.svg" alt="" width="62" height="49"></a>
+      <a class="brand" href="./" aria-label="Yushi Huang, home"><img src="assets/calabi-yau.svg" alt="" width="100" height="100"></a>
       <nav aria-label="Main">
         <a href="./" aria-current="page">Home</a>
         <a href="./writing.html">Writing</a>
@@ -45,22 +45,11 @@
             <p class="venue">Manuscript submitted at SIAM Journal on Scientific Computing, 2026</p>
             <div class="actions">
               <button aria-expanded="false" aria-controls="abstract">Abstract</button>
-              <button aria-expanded="false" aria-controls="bibtex">BibTeX</button>
             </div>
           </div>
           <section class="panel" id="abstract" hidden>
             <h4>Abstract</h4>
             <p>We formulate and analyze a novel unsupervised framework for learning solutions to elliptic partial differential equations (PDEs) by minimizing a physical-based local mass conservation loss inspired by the property of discontinuous Galerkin (DG) methods. Our method trains neural networks to predict solutions of PDEs that lie in the DG space. The loss function penalizes violations of local mass balance on each element and penalizes discontinuities of functions and normal fluxes across mesh interfaces. Error bounds are theoretically derived and show convergence of the unsupervised method with respect to the mesh sizes under the assumption of controlled optimization error. Our method achieves accuracy comparable to traditional DG solvers across multiple grid resolutions for various exact solutions. We further demonstrate that our predicted solutions can serve as efficient initial guesses for iterative linear solvers. Our results highlight the effectiveness of embedding physical conservation laws directly into learning objectives for scientific machine learning.</p>
-          </section>
-          <section class="panel" id="bibtex" hidden>
-            <h4>BibTeX</h4>
-            <pre>@unpublished{celaya2026learning,
-  title = {Learning Solutions to Elliptic {PDEs} via Local Mass Conservation Minimization},
-  author = {Celaya, Adrian and Huang, Yushi and Wang, Yimo and Fuentes, David and Riviere, Beatrice},
-  year = {2026},
-  note = {Manuscript}
-}</pre>
-            <button class="secondary" id="copy" aria-live="polite">Copy BibTeX</button>
           </section>
         </article>
       </section>

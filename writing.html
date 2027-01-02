@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Writing · Yushi Huang</title>
-  <meta name="description" content="Three projects from the 2026 MIT Summer Geometry Initiative.">
-  <link rel="icon" href="assets/mark.svg">
-  <link rel="stylesheet" href="style.css?v=2">
-  <script src="site.js" defer></script>
+  <meta name="description" content="Research blog posts, coursework, and directed reading by Yushi Huang.">
+  <link rel="icon" href="assets/calabi-yau.svg">
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="site.js?v=4" defer></script>
 </head>
 <body>
   <div class="wrapper">
     <header class="bar">
-      <a class="brand" href="./" aria-label="Yushi Huang, home"><img src="assets/mark.svg" alt="" width="62" height="49"></a>
+      <a class="brand" href="./" aria-label="Yushi Huang, home"><img src="assets/calabi-yau.svg" alt="" width="100" height="100"></a>
       <nav aria-label="Main">
         <a href="./">Home</a>
         <a href="./writing.html" aria-current="page">Writing</a>
@@ -24,33 +24,43 @@
     <main>
       <section class="writing">
         <h1>Writing</h1>
-        <p class="sub">Project blog posts from the <a href="https://summergeometry.org/sgi2026/">MIT Summer Geometry Initiative</a>, 2026.</p>
-        <article class="post" id="protein">
-          <img src="assets/protein.svg" alt="" width="160" height="95">
-          <div>
-            <h2>How many moving parts does a protein have?</h2>
-            <p>Can a single rigid motion explain how hundreds of residues move? We look for groups of residues that move together across several protein conformations.</p>
-            <!-- Replace the status below with the link to the published post. -->
-            <span class="status">Coming soon</span>
-          </div>
-        </article>
-        <article class="post" id="slices">
-          <img src="assets/slices.svg" alt="" width="160" height="95">
-          <div>
-            <h2>Reconstructing 3D surfaces from sparse slices</h2>
-            <p>Given a handful of planar cross sections, how much of a shape can we recover? We use a 3D U-Net to predict signed distances between the observed slices.</p>
-            <!-- Replace the status below with the link to the published post. -->
-            <span class="status">Coming soon</span>
-          </div>
-        </article>
+        <p class="sub">Project blog posts from the <a href="https://sgi.mit.edu/">MIT Summer Geometry Initiative</a>, 2026.</p>
         <article class="post" id="flow">
           <img src="assets/flow.svg" alt="" width="160" height="95">
           <div>
-            <h2>Clebsch methods for incompressible Euler flow</h2>
-            <p>We follow scalar labels carried by a fluid, reconstruct the velocity on a triangular mesh, and compare two ways of advancing the flow in time.</p>
-            <!-- Replace the status below with the link to the published post. -->
-            <span class="status">Coming soon</span>
+            <h2>Geometric Fluid Simulation with Clebsch Representation</h2>
+            <p>We combine the Clebsch representation with discrete exterior calculus to simulate incompressible fluids while preserving their geometric structure.</p>
+            <div class="entry-links"><a href="https://summergeometry.org/sgi2026/geometric-fluid-simulation-with-clebsch-representation/">Blog</a><span class="link-separator" aria-hidden="true">/</span><a href="https://github.com/hys1001/Fluid-Simulation-on-Curved-Surfaces">Code</a></div>
           </div>
+        </article>
+        <article class="post" id="protein">
+          <img src="assets/protein.svg" alt="" width="160" height="95">
+          <div>
+            <h2>Laplace-Beltrami Co-Segmentation of Protein Conformational Ensembles</h2>
+            <p>Can a single rigid motion explain how hundreds of residues move? We look for groups of residues that move together across several protein conformations.</p>
+            <div class="entry-links"><a href="https://summergeometry.org/sgi2026/laplace-beltrami-co-segmentation-of-protein-conformational-ensembles/">Blog</a></div>
+          </div>
+        </article>
+        <article class="post" id="slices">
+          <img class="reconstruction" src="assets/slices-reconstruction.webp" alt="Sparse MRI cross-sections, a reconstructed 3D brain surface, and comparison with the reference segmentation." width="1000" height="563" loading="lazy">
+          <div>
+            <h2>Reconstructing 3D Surfaces from Sparse Slices</h2>
+            <p>Given a handful of planar cross sections, how much of a shape can we recover? We use a 3D U-Net to predict signed distances between the observed slices.</p>
+            <div class="entry-links"><a href="https://summergeometry.org/sgi2026/a-funnel-description-of-how-to-turn-2d-slices-into-3d-objects/">Blog</a></div>
+          </div>
+        </article>
+      </section>
+      <section class="other-writing" aria-labelledby="other-writing">
+        <h2 id="other-writing">Other Writing</h2>
+        <article class="writing-entry">
+          <h3>Brownian Motion and Elliptic Boundary Value Problems</h3>
+          <p>UPenn MATH 6440: Partial Differential Equations</p>
+          <div class="entry-links"><a href="https://drive.google.com/file/d/1XeQwfF2iNAa8TlV-c5H_rf6c9lTBow4O/view?usp=sharing">Paper</a><span class="link-separator" aria-hidden="true">/</span><a href="https://drive.google.com/file/d/1NPVsekOPhDl31Ipg-MxS4M05qQ7LL3H7/view?usp=sharing">Presentation</a></div>
+        </article>
+        <article class="writing-entry">
+          <h3>Directed Reading Program</h3>
+          <p>Fall 2026</p>
+          <div class="entry-links"><a href="https://drive.google.com/file/d/1KTZm33H90JYnR9cPZ-93HnjNz4LNOfoQ/view?usp=sharing">Presentation</a></div>
         </article>
       </section>
     </main>

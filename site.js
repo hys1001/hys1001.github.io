@@ -27,21 +27,6 @@ if (get('.paper')) {
       document.getElementById(other.getAttribute('aria-controls')).hidden=!open;
     }
   };
-  const copy=get('#copy');
-  copy.onclick=async()=>{
-    try {
-      await navigator.clipboard.writeText(get('pre').innerText);
-      copy.textContent='Copied';
-    } catch {
-      const range = document.createRange();
-      range.selectNodeContents(get('pre'));
-      const selection=window.getSelection();
-      selection.removeAllRanges();
-      selection.addRange(range);
-      copy.textContent='Selected for copying';
-    }
-    setTimeout(()=>copy.textContent='Copy BibTeX',2300);
-  };
   const plot=get('#plot');
   const graphic=get('#plot object');
   const motion=get('#motion');
