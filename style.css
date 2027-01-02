@@ -23,8 +23,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .bar{position:relative;height:46px;justify-content:center}
 .bar:after{content:"";position:absolute;bottom:0;background:var(--line);height:1px;width:100%;box-shadow:0 0 0 100vmax var(--line);clip-path:inset(0 -100vmax)}
 .brand{position:absolute;left:0}
-.brand img{display:block;width:34px;height:auto}
-.dark .brand img,.dark .post img{filter:brightness(1.7) saturate(.7)}
+.brand img{display:block;width:42px;height:auto}
+.dark .post img{filter:brightness(1.7) saturate(.7)}
 nav{gap:22px}
 nav a{color:var(--quiet);padding:10px 0}
 nav a[aria-current],.theme:hover{color:var(--active)}
